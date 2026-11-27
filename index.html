@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar de Verano · Menú</title>
+<meta name="description" content="Menú de Bar de Verano, Bruselas 7, Col. Juárez. Café de día, bar de tarde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tranquila, de barrio, como la carta impresa sobre la barra
+   IDEA: la tarjeta de papel que te dan en la mesa, con el logo a mano en azul
+   PICTURE: el logo manuscrito grande, como en la carta
+   COLOUR and TYPE: papel crema, tinta casi negra, azul del logo; Crimson Pro (la serif de su carta)
+   LAYOUT: una columna angosta, secciones con títulos en cursiva, accesos fijos arriba */
+:root{color-scheme:light;--bg:#f5f1e8;--paper:#fbf8f2;--ink:#1d1c1a;--soft:#5d5a53;--blue:#4f86ae;--rule:#ddd5c6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:100px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Crimson Pro",Georgia,"Times New Roman",serif;overflow-x:clip}
+.card{max-width:560px;margin:0 auto;background:var(--paper);min-height:100vh;padding:0 clamp(22px,7vw,48px) 40px;box-shadow:0 0 0 1px var(--rule)}
+header{padding:44px 0 18px;text-align:center}
+.logo{width:min(78%,340px);height:auto;display:block;margin:0 auto}
+.logo{mix-blend-mode:multiply}
+.logotxt{margin:0;color:var(--blue);font-style:italic;font-weight:700;font-size:54px;line-height:1}
+.sub{margin:14px 0 0;color:var(--soft);font-size:17px}
+.tabs{position:sticky;top:0;z-index:2;background:var(--paper);display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;border-radius:16px;border:1.5px solid var(--blue);color:var(--blue);text-decoration:none;font-style:italic;font-weight:700;font-size:26px;line-height:1}
+.tabs a small{font-style:normal;font-weight:400;font-size:14px;margin-top:4px;opacity:.85}
+.tabs a[aria-selected=true]{background:var(--blue);color:#fff}
+.tabs a:focus-visible,.btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.panel[hidden]{display:none}
+section{padding:30px 0 6px}
+h2{font-style:italic;font-weight:700;font-size:30px;line-height:1.1;margin:0 0 14px;letter-spacing:.01em}
+ul{list-style:none;margin:0;padding:0}
+li{padding:7px 0;border-bottom:1px dotted var(--rule)}
+li:last-child{border-bottom:0}
+.d{display:block;color:var(--soft);font-size:16px;line-height:1.4;margin-top:2px}
+.note{color:var(--blue);font-style:italic;font-size:17px;margin:10px 0 0}
+.k{font-weight:500}
+.go{margin-top:38px;padding-top:26px;border-top:1px solid var(--rule);text-align:center}
+.btns{display:grid;gap:10px;margin:18px 0 6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:14px;text-decoration:none;font-size:19px;font-weight:500}
+.btn.p{background:var(--blue);color:#fff}
+.btn.s{border:1.5px solid var(--blue);color:var(--blue)}
+.btn svg{width:20px;height:20px;flex:none}
+.addr{font-size:20px;margin:0}
+.hrs{color:var(--soft);font-size:16px;margin:6px 0 0}
+footer{text-align:center;color:var(--soft);font-size:15px;padding:26px 0 0}
+footer a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="card">
+ <header>
+  <img class="logo" alt="Bar de Verano" width="340" height="150" src="https://drive.google.com/thumbnail?id=12FDri_bKuWtLrFxQs_D-2lPaiI--Uf-2&amp;sz=w800" onerror="this.outerHTML='&lt;p class=&quot;logotxt&quot;&gt;Bar de Verano&lt;/p&gt;'">
+  <p class="sub">Café de día, bar de tarde · Col. Juárez</p>
+ </header>
+
+ <div class="tabs" role="tablist" aria-label="Menú">
+  <a id="t-cafe" role="tab" href="#cafe">Café<small>de día</small></a>
+  <a id="t-bar" role="tab" href="#bar">Bar<small>de tarde</small></a>
+ </div>
+
+
+ <div class="panel" id="p-cafe">
+ <section id="s-cafe"><h2>Café y más</h2><ul>
+  <li>Espresso</li><li>Americano</li><li>Cortado</li><li>Flat white</li><li>Cappuccino</li><li>Latte</li>
+  <li>Espresso tónico</li><li>Matcha latte</li><li>Houjicha latte</li><li>Chai latte</li><li>Chai sucio</li>
+  <li>Chocolate caliente o frío</li><li>Mocha</li></ul>
+  <p class="note">También con leche de avena (Oatly)</p></section>
+
+ <section id="bebidas"><h2>Bebidas</h2><ul>
+  <li>Jugo de naranja</li><li>Naranjada mineral</li><li>Topo Chico</li><li>Suero</li><li>Coca-Cola</li></ul></section>
+
+ <section id="pan"><h2>Pan dulce</h2><ul>
+  <li>Croissant</li><li>Rol de guayaba</li><li>Scone de chabacano</li><li>Concha de vainilla</li><li>Panqué de limón</li></ul></section>
+
+ <section id="sandwiches"><h2>Sandwiches</h2><ul>
+  <li><span class="k">Arbolito</span><span class="d">Ciabatta, jamón ahumado, queso suizo, mayonesa verde, encurtidos.</span></li>
+  <li><span class="k">De Verano</span><span class="d">Ciabatta, jocoque, salsa de chile manzano tatemado, prosciutto, jamón ahumado, corazones de alcachofa.</span></li></ul></section>
+
+ </div>
+ <div class="panel" id="p-bar">
+ <section id="picar"><h2>Para picar</h2><ul>
+  <li>Papas con valentina</li><li>Aceitunas preparadas</li><li>Papas preparadas</li></ul></section>
+
+ <section id="s-bar"><h2>Vino, chelas, etc.</h2><ul>
+  <li><span class="k">Cerveza</span><span class="d">Carta Blanca, Modelo, Victoria, Corona</span></li>
+  <li>Vino blanco</li><li>Vino tinto</li><li>Vermut</li><li>Negroni</li><li>Cuba</li><li>Mezcal</li>
+  <li>Tequila blanco</li><li>Tequila Dobel Tahona</li>
+  <li><span class="k">Tequila Reserva de la Familia</span><span class="d">Platino, Reposado y Extra Añejo</span></li></ul></section>
+
+ <section id="cocteles"><h2>Cocteles</h2><ul>
+  <li>Martini seco</li><li>Martini sucio</li><li>Espresso martini</li><li>Carajillo</li></ul></section>
+
+ <section><h2>Sin alcohol</h2><ul>
+  <li>Topo Chico</li><li>Suero</li><li>Coca-Cola</li></ul></section>
+ </div>
+
+ <div class="go">
+  <p class="addr">Bruselas 7, Col. Juárez</p>
+  <p class="hrs">Martes a domingo desde las 8:00 · Bar de miércoles a sábado</p>
+  <div class="btns">
+   <a class="btn p" href="https://search.google.com/local/writereview?placeid=ChIJ0xb-BPL_0YURmn-9udU7zFA">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>Déjanos tu reseña</a>
+   <a class="btn s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bar+de+Verano&amp;destination_place_id=ChIJ0xb-BPL_0YURmn-9udU7zFA">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cómo llegar</a>
+  </div>
+ </div>
+ <footer>Síguenos en <a href="https://www.instagram.com/bar.de.verano.df/">@bar.de.verano.df</a></footer>
+</main>
+<script>
+{
+ const tabs={cafe:document.getElementById('t-cafe'),bar:document.getElementById('t-bar')};
+ const panels={cafe:document.getElementById('p-cafe'),bar:document.getElementById('p-bar')};
+ function guess(){const d=new Date(),day=d.getDay(),h=d.getHours();return (day>=3&&day<=6&&h>=16)?'bar':'cafe'}
+ function show(k,scroll){if(!panels[k])k=guess();
+  for(const n in panels){const on=n===k;panels[n].hidden=!on;tabs[n].setAttribute('aria-selected',on)}
+  if(scroll){const t=document.querySelector('.tabs');window.scrollTo({top:t.offsetTop,behavior:'auto'})}}
+ for(const n in tabs)tabs[n].addEventListener('click',e=>{e.preventDefault();try{history.replaceState(null,'','#'+n)}catch(_){location.hash=n}show(n,window.scrollY>document.querySelector('.tabs').offsetTop)});
+ window.addEventListener('hashchange',()=>show(location.hash.slice(1),false));
+ show(location.hash.slice(1),false);
+}
+</script>
+</body>
+</html>
